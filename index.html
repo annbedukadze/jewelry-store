@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adorné</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.1.0/magnific-popup.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- საწყისი ეკრანი -->
+  <div id="intro">
+    <img src="images/intro.gif" alt="">
+    <div class="intro-text">
+      <h1>Adorné</h1>
+    </div>
+  </div>
+
+  <header>
+    <span class="logo">Adorné</span>
+    <nav>
+      <button data-page="catalog">კატალოგი</button>
+      <button data-page="favorites">ფავორიტები (<span id="favCount">0</span>)</button>
+      <button data-page="order">შეკვეთა</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="catalog" class="page">
+      <h2>კატალოგი</h2>
+      <div class="filters">
+        <input type="search" id="search" placeholder="ძიება">
+        <select id="material">
+          <option value="">ყველა მასალა</option>
+        </select>
+        <select id="category">
+          <option value="">ყველა კატეგორია</option>
+        </select>
+        <span>ფასი <b id="priceValue">200</b> ₾-მდე</span>
+        <input type="range" id="maxPrice" min="20" max="200" value="200">
+      </div>
+      <p id="message"></p>
+      <div id="products" class="grid"></div>
+    </section>
+
+    <section id="product" class="page">
+      <button data-page="catalog">← უკან</button>
+      <div class="detail">
+        <div>
+          <div id="mainImage" class="photo"></div>
+          <div id="thumbs"></div>
+        </div>
+        <div>
+          <h2 id="pName"></h2>
+          <p id="pInfo"></p>
+          <div id="engraveBox">
+            <p>გრავირების ტექსტი</p>
+            <input type="text" id="engraving" maxlength="20">
+          </div>
+          <p class="price">ფასი: <span id="total"></span> ₾</p>
+          <button class="main-btn" id="buy">შეკვეთა</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="favorites" class="page">
+      <h2>ფავორიტები</h2>
+      <p id="favInfo"></p>
+      <div id="favList" class="grid"></div>
+    </section>
+
+    <section id="order" class="page">
+      <h2>შეკვეთა</h2>
+      <form id="orderForm">
+        <input id="name" placeholder="სახელი">
+        <input id="phone" placeholder="ტელეფონი (5XXXXXXXX)">
+        <input id="email" placeholder="ელფოსტა">
+        <input id="address" placeholder="მისამართი">
+        <select id="item">
+          <option value="">აირჩიე ნივთი</option>
+        </select>
+        <input id="orderEngraving" placeholder="გრავირება" maxlength="20">
+        <p class="price">გადასახდელი: <span id="orderTotal">0</span> ₾</p>
+        <p id="error"></p>
+        <button class="main-btn">გაგზავნა</button>
+      </form>
+      <p id="success">მადლობა! შეკვეთა მიღებულია.</p>
+    </section>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.1.0/jquery.magnific-popup.min.js"></script>
+  <script src="classes.js"></script>
+  <script src="app.js"></script>
+  <script src="form.js"></script>
+</body>
+</html>

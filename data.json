@@ -1,0 +1,17 @@
+[
+ {"id":1,"name":"ვერცხლის სამაჯური","category":"სამაჯური","material":"ვერცხლი","price":100,"engrave":true},
+ {"id":2,"name":"თხელი ყელსაბამი","category":"ყელსაბამი","material":"ვერცხლი","price":85,"engrave":false},
+ {"id":3,"name":"ყელსაბამი 'Allure'","category":"ყელსაბამი","material":"ვერცხლი","price":120,"engrave":false},
+ {"id":4,"name":"გულის შარმი","category":"შარმი","material":"ვერცხლი","price":30,"engrave":false},
+ {"id":5,"name":"ვინტაჟური ყელსაბამი","category":"ყელსაბამი","material":"ვერცხლი","price":130,"engrave":true},
+ {"id":6,"name":"მარგალიტის შარმი","category":"შარმი","material":"მარგალიტი","price":50,"engrave":false},
+ {"id":7,"name":"ნამის საყურეები","category":"საყურე","material":"ვერცხლი","price":85,"engrave":false},
+ {"id":8,"name":"სტერლინგის შარმი","category":"შარმი","material":"სტერლინგი","price":55,"engrave":true},
+ {"id":9,"name":"მარგალიტის სამაჯური","category":"სამაჯური","material":"მარგალიტი","price":145,"engrave":true},
+ {"id":10,"name":"BFF შარმი","category":"შარმი","material":"ვერცხლი","price":50,"engrave":true},
+ {"id":11,"name":"გულის ბეჭედი","category":"ბეჭედი","material":"ვერცხლი","price":90,"engrave":true},
+ {"id":12,"name":"შარმიანი ყელსაბამი","category":"ყელსაბამი","material":"ვერცხლი","price":170,"engrave":true},
+ {"id":13,"name":"ჯაჭვის სამაჯური","category":"სამაჯური","material":"ვერცხლი","price":80,"engrave":true},
+ {"id":14,"name":"ოქროსფერი ბეჭედი","category":"ბეჭედი","material":"ვერცხლი","price":200,"engrave":false},
+ {"id":15,"name":"ოქროსფერი საყურე","category":"საყურე","material":"სტერლინგი","price":120,"engrave":true}
+]

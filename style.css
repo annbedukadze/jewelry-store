@@ -1,0 +1,171 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Georgia, serif;
+  color: #4a342c;
+  background: #efe9e7;
+  line-height: 1.6;
+}
+
+/* საწყისი ეკრანი */
+#intro {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  background: #b98f8a;
+  cursor: pointer;
+}
+
+#intro img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.intro-text {
+  position: absolute;
+  bottom: 12%;
+  width: 100%;
+  text-align: center;
+  color: white;
+  text-shadow: 0 2px 10px black;
+}
+
+.intro-text h1 {
+  font-size: 48px;
+}
+
+/* ზედა მენიუ */
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 18px 6%;
+  background: #4a342c;
+  color: white;
+}
+
+.logo {
+  font-size: 26px;
+}
+
+header button {
+  color: white;
+}
+
+button {
+  font: inherit;
+  background: none;
+  border: none;
+  padding: 8px 14px;
+  cursor: pointer;
+}
+
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 30px 20px;
+}
+
+.page {
+  display: none;
+}
+
+h2 {
+  margin-bottom: 16px;
+}
+
+/* ფილტრები */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+input,
+select {
+  font: inherit;
+  padding: 10px;
+  border: 1px solid #a69c98;
+  border-radius: 6px;
+}
+
+/* ნივთები */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 12px;
+  text-align: center;
+}
+
+.photo {
+  aspect-ratio: 1;
+  background-color: #d9bcb8;
+  background-size: cover;
+  background-position: center;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.detail {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.detail > div {
+  flex: 1;
+  min-width: 280px;
+}
+
+#thumbs {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+#thumbs .photo {
+  width: 80px;
+}
+
+.price {
+  font-size: 22px;
+  margin: 16px 0;
+}
+
+.main-btn {
+  background: #4a342c;
+  color: white;
+  border-radius: 6px;
+}
+
+/* ფორმა */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 450px;
+}
+
+#error {
+  color: #a32626;
+}
+
+#success {
+  display: none;
+  background: white;
+  padding: 20px;
+  margin-top: 16px;
+}
