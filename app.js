@@ -26,12 +26,21 @@ async function loadProducts() {
 
 // ჩამოსაშლელი სიების შევსება
 function fillSelects() {
-  const materials = new Set(products.map((p) => p.material));
-  const categories = new Set(products.map((p) => p.category));
+  const materials = [];
+  const categories = [];
+
+  products.forEach((p) => {
+    if (!materials.includes(p.material)) {
+      materials.push(p.material);
+    }
+    if (!categories.includes(p.category)) {
+      categories.push(p.category);
+    }
+    $("#item").append(new Option(p.name, p.id));
+  });
 
   materials.forEach((m) => $("#material").append(new Option(m, m)));
   categories.forEach((c) => $("#category").append(new Option(c, c)));
-  products.forEach((p) => $("#item").append(new Option(p.name, p.id)));
 }
 
 // ერთი ნივთის ბარათი
